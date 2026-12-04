@@ -7,6 +7,11 @@ Classification des chiffres manuscrits du jeu Digits (1 797 images 8x8) par une
 régression logistique multi-classes codée à la main et entraînée par descente de
 gradient, puis comparée à `LogisticRegression` de scikit-learn.
 
+## Poster du projet
+
+![Poster du projet](poster.png)
+
+
 ## Fichiers
 
 - `Data.py` : chargement, normalisation, découpage train/test, one-hot
